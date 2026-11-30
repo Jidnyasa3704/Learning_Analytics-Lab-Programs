@@ -1,9 +1,7 @@
-# Student Learning Analytics Using Machine Learning
+# Learning Analytics Lab Programs 
 
 ## Project Description
-This project analyzes student academic data using Python and Machine Learning techniques.
-
-It predicts student outcomes based on academic and other related information.
+These programs analyzes student academic data using Python and Machine Learning techniques.
 
 
 ## Technologies Used
@@ -37,7 +35,8 @@ It predicts student outcomes based on academic and other related information.
 
 ## Project Structure
 
-- `data.csv` – Original dataset
+- `data.csv` – Original dataset (dataset link:
+https://archive.ics.uci.edu/dataset/697/predict+students+dropout+and+academic+success)
 - `program1.py` to `program13.py` – Python programs
 - `requirements.txt` – Required Python libraries
 - `output_images/` – Program output images
