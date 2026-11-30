@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ::writing{variant="document" id="62841"}
 # Learning Analytics Programs
 
@@ -46,3 +47,7 @@ It generates classification reports, accuracy scores, confusion matrices, graphs
 ## Conclusion
 This project demonstrates how machine learning techniques can be used to analyze student academic performance and predict student outcomes.
 :::
+=======
+# Learning_Analytics-Lab-Programs
+Python implementation of programs
+>>>>>>> e702777dfb441b748ef9cb0110132590aeaf3fe5
